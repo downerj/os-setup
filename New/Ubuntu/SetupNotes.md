@@ -334,6 +334,12 @@ Download the Linux AppImage at:
 - [love2d.org](https://love2d.org/)
 - [github.com/love2d/love/releases](https://github.com/love2d/love/releases)
 
+## Logisim Evolution
+
+Download the installer (Linux or .JAR) at:
+- [logisimevolution.com/download/#linux](https://logisimevolution.com/download/#linux)
+- [logisimevolution.com/download/#universal-jar](https://logisimevolution.com/download/#universal-jar)
+
 ## Hiding App Launchers
 
 To hide an app launcher, find the corresponding `*.desktop` file (in `/usr/share/applications/`, `/.local/share/applications/`, etc.), and add the following lines:
